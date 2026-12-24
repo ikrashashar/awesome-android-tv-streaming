@@ -6,6 +6,7 @@ and Roku streaming setup and optimization.
 
 ## Setup Guides
 
+- [VelaTV Guides](https://velatv.org/how-to-use-telegram-on-tv) — Native Android TV & Google TV playback guides for personal SMB/NAS, WebDAV, Google Drive & Telegram videos on 8GB/16GB sticks (Mi Box, Shield TV, Onn 4K Pro)
 - [YouCinez](https://youcinez.com) — 
   Complete installation guides and AV1 
   benchmark data for Android TV and 
